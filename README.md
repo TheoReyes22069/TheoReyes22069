@@ -1,16 +1,14 @@
-## Hi there 👋
+# Howdy, I'm TheoReyes22069 ⌨️
 
-<!--
-**TheoReyes22069/TheoReyes22069** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who loves martial arts
 
-Here are some ideas to get you started:
+### Away from the keyboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Into 3D printing and street photography
+- Trying to keep the plants alive
+
+### Toolbox
+
+- JavaScript & React, TypeScript, Rust, PHP, TypeScript & Node.js, Go
+
+_Cheers!_
